@@ -90,6 +90,7 @@ from .transformer import Transformer, TransformerLayer
 from .transformers_model import TransformersModel
 from .rasc import RASCCrossEncoder as RASCCrossEncoder
 from .llm_ehr_encoder import LLMEHREncoder as LLMEHREncoder
+from .stepwise_transformer import StepWiseTransformer
 from .ehr_fm import (
     EHRFoundationModelBase as EHRFoundationModelBase,
     HFEHRFoundationModel as HFEHRFoundationModel,
